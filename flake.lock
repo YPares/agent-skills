@@ -3,11 +3,11 @@
     "agent-skills-context-eng": {
       "flake": false,
       "locked": {
-        "lastModified": 1795737924,
-        "narHash": "sha256-UeQv25Z9l8FwWDkeldGsMXj1BwEnRXzsdm0RXYYrgC4=",
+        "lastModified": 1798090555,
+        "narHash": "sha256-wTxbBrJLT0bjsYNS4ya92pBTiPCAkCEK5CeVb/n1B9o=",
         "owner": "muratcankoylan",
         "repo": "Agent-Skills-for-Context-Engineering",
-        "rev": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+        "rev": "0129d834c3f03effb7567ab54560ab67c5aa4048",
         "type": "github"
       },
       "original": {
