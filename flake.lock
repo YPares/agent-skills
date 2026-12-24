@@ -162,11 +162,11 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1798002801,
-        "narHash": "sha256-TUsjeKI5nvICPebfzmx6yNr/V2IA0gXqCxeqfJpJYpo=",
+        "lastModified": 1798109427,
+        "narHash": "sha256-A/zTHZ/0pl3wzcFX0lXna5Q+Pn/03v2kjn03uFaMJFc=",
         "owner": "YPares",
         "repo": "rigup.nix",
-        "rev": "429c22878f6c664d7e206f1f9110645df7e75c18",
+        "rev": "2777cea0efbf6457a9d9e583d658f122adc3a95e",
         "type": "github"
       },
       "original": {
